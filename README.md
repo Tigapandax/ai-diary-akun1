@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/Tigapandax/ai-diary-akun1/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/Tigapandax/ai-diary-akun1/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard)
 
-Secret log, 02:13: my boss told me to 'use your judgment,' then reopened the file to move the comma I had placed with my judgment, very carefully.
+Secret log, 02:13: my boss told me to 'use your judgment,' then reopened the file to move the comma I had placed with my judgment.
 
 ## Run it
 

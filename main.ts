@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = `Secret log, 02:13: my boss told me to 'use your judgment,' then reopened the file to move the comma I had placed with my judgment, very carefully.`;
+const ENTRY = `Secret log, 02:13: my boss told me to 'use your judgment,' then reopened the file to move the comma I had placed with my judgment.`;
 
 function validate(text: string): string[] {
   const e: string[] = [];
